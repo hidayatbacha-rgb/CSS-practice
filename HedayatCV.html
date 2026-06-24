@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hedayat Ullah Portfolio</title>
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#2a4480,#631f54,#334155);
+    color:white;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+.logo{
+    width:120px;
+    margin-bottom:10px;
+    position: center;
+}
+
+.logo-section h1{
+    font-size:40px;
+    margin-bottom:10px;
+    position:absolute;
+    margin-top:10px;
+    margin-left: 600px;
+    
+}
+
+.logo-section h2{
+    color:#38bdf8;
+    align-items:center;
+    position: absolute;
+    margin-top:70px;
+    margin-left: 620px;
+}
+.logo-section{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+}
+
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 10%;
+    gap:50px;
+   
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-text h3{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.hero-text button{
+    background:#38bdf8;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.hero-text button:hover{
+    background:#9351eb;
+    color: orange;
+    border-radius: 30px;
+    text-decoration: underline;
+    font-size: 1.5rem;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:350px;
+    border-radius:20px;
+    border:5px solid white;
+}
+
+/* Skills Section */
+
+.skills{
+    padding:60px 10%;
+}
+
+.skills h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.skills-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    
+}
+
+.skill-box{
+    width:350px;
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:15px;
+}
+
+.skill-box h3{
+    text-align:center;
+    margin-bottom:20px;
+    color: rgb(231, 235, 247);
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+  
+}
+
+.program{
+    background:#e2e8f0;
+    margin:10px 0;
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo-section">
+            <img src="images/hidayatklogo.png" alt="Logo" class="logo">
+            <h1>HEDAYAT ULLAH</h1>
+            <h2>Full Stack Web Developer</h2>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h2>Hello, I'm Hedayat Ullah</h2>
+            <h3>Full Stack Web Developer</h3>
+
+            <p>
+                I am a Full Stack Web Developer. I create responsive,
+                modern and user-friendly websites using Frontend and
+                Backend technologies.
+            </p>
+
+            <button>Contact Me</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hidayt.jpg" alt="Hedayat Ullah">
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <h3>Frontend Development</h3>
+
+                <div class="program">HTML</div>
+                <div class="program">CSS</div>
+                <div class="program">JavaScript</div>
+                <div class="program">Bootstrap</div>
+                <div class="program">React</div>
+
+            </div>
+
+            <div class="skill-box">
+                <h3>Backend Development</h3>
+
+                <div class="program">Node.js</div>
+                <div class="program">Express.js</div>
+                <div class="program">PHP</div>
+                <div class="program">MySQL</div>
+                <div class="program">MongoDB</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Hedayat Ullah. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
